@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Alabhya Srivastava Web Design</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+        }
+
+        header {
+            background: linear-gradient(135deg, #C4A57B 0%, #8B7355 100%);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            z-index: 100;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s ease;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #C4A57B 0%, #8B7355 100%);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .blog-container {
+            max-width: 900px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .blog-post {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .blog-post:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .blog-date {
+            color: #999;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .blog-post h3 {
+            color: #C4A57B;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .blog-category {
+            display: inline-block;
+            background: #C4A57B;
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .blog-excerpt {
+            color: #666;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .read-more {
+            display: inline-block;
+            color: #C4A57B;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        .read-more:hover {
+            color: #8B7355;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 1rem;
+            }
+
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Alabhya Srivastava</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Latest Blog Posts</h1>
+        <p>Tips, tricks, and insights from our expert team</p>
+    </section>
+
+    <section class="blog-container">
+        <article class="blog-post">
+            <div class="blog-date">December 28, 2025</div>
+            <span class="blog-category">Web Development</span>
+            <h3>10 Essential Web Design Tips for 2025</h3>
+            <p class="blog-excerpt">Discover the latest trends in web design that will make your website stand out. From minimalist aesthetics to advanced animations, we cover everything you need to know to create stunning web experiences...</p>
+            <a href="#" class="read-more">Read More →</a>
+        </article>
+
+        <article class="blog-post">
+            <div class="blog-date">December 25, 2025</div>
+            <span class="blog-category">Mobile Development</span>
+            <h3>Building High-Performance Mobile Apps</h3>
+            <p class="blog-excerpt">Learn the best practices for developing mobile applications that are fast, responsive, and user-friendly. We discuss optimization techniques, battery efficiency, and memory management...</p>
+            <a href="#" class="read-more">Read More →</a>
+        </article>
+
+        <article class="blog-post">
+            <div class="blog-date">December 22, 2025</div>
+            <span class="blog-category">SEO</span>
+            <h3>SEO Strategies That Actually Work</h3>
+            <p class="blog-excerpt">Stop wasting time on outdated SEO tactics. In this comprehensive guide, we share proven strategies that have helped our clients increase organic traffic by 300%...</p>
+            <a href="#" class="read-more">Read More →</a>
+        </article>
+
+        <article class="blog-post">
+            <div class="blog-date">December 20, 2025</div>
+            <span class="blog-category">Technology</span>
+            <h3>The Future of Cloud Computing</h3>
+            <p class="blog-excerpt">Explore emerging trends in cloud technology and how they're reshaping the industry. From serverless architecture to edge computing, we discuss what's next...</p>
+            <a href="#" class="read-more">Read More →</a>
+        </article>
+
+        <article class="blog-post">
+            <div class="blog-date">December 18, 2025</div>
+            <span class="blog-category">Cybersecurity</span>
+            <h3>Protecting Your Web Application from Cyber Threats</h3>
+            <p class="blog-excerpt">Security should be your top priority. Learn about common vulnerabilities and how to implement robust security measures to protect your applications and user data...</p>
+            <a href="#" class="read-more">Read More →</a>
+        </article>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Alabhya Srivastava. All rights reserved. | Web Design Blog</p>
+    </footer>
+</body>
+</html>

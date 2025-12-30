@@ -1,0 +1,31 @@
+# Ignore dependencies
+node_modules/
+.env
+.env.local
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Build
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Testing
+.nyc_output/
+coverage/
+
+# Deployment
+.netlify
+.vercel
